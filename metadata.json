@@ -1,0 +1,5 @@
+{
+  "name": "Schema & Structured Data AI Bridge",
+  "description": "An AI-powered bridge to generate and manage WordPress-compatible Schema & Structured Data (JSON-LD).",
+  "requestFramePermissions": []
+}
